@@ -1,0 +1,39 @@
+{
+  "timestamp": 1750206174.912817,
+  "function": "fill_and_name_pdfs",
+  "client_email": "supperisready10@gmail.com",
+  "thread_id": "197806a7e18f25ef",
+  "pdf_paths": [
+    "attachments/197806a7e18f25ef/contract_page1.pdf"
+  ],
+  "new_kvs": {
+    "buyer": {
+      "last_name": "majorf",
+      "first_name": "major"
+    },
+    "seller": {
+      "first_name": "point",
+      "last_name": "pissoff"
+    }
+  },
+  "final_response": {
+    "success": true,
+    "filled_pdfs_file_paths": [
+      "attachments/filled_real_estate_contract_2025-06-17.pdf"
+    ],
+    "failed_fills": [],
+    "ambiguous_fields": [
+      "seller_address",
+      "buyer_address",
+      "real_property_address",
+      "personal_property_included",
+      "personal_property_excluded",
+      "additional_deposit_date",
+      "written_loan_commitment_obtained_by_date",
+      "closing_date",
+      "lender_office_county_name"
+    ],
+    "error": "None"
+  },
+  "completion_timestamp": 1750206199.0870814
+}
